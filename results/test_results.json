@@ -1,0 +1,35 @@
+{
+  "dataset": "Breast Cancer Wisconsin (Diagnostic), UCI via scikit-learn",
+  "n": 569,
+  "n_train": 455,
+  "n_test": 114,
+  "seed": 42,
+  "best_model": "Logistic regression",
+  "runner_up": "SVM (RBF)",
+  "best_params": {
+    "clf__C": 1
+  },
+  "threshold": 0.3025,
+  "test": {
+    "tp": 41,
+    "tn": 71,
+    "fp": 1,
+    "fn": 1,
+    "sensitivity": 0.9762,
+    "specificity": 0.9861,
+    "ppv": 0.9762,
+    "npv": 0.9861,
+    "accuracy": 0.9825,
+    "balanced_accuracy": 0.9812,
+    "youden": 0.9623,
+    "f1": 0.9762,
+    "mcc": 0.9623
+  },
+  "test_auc": 0.996,
+  "mcnemar_vs_runner_up": {
+    "n01": 1,
+    "n10": 2,
+    "statistic": 0.0,
+    "p_value": 1.0
+  }
+}
